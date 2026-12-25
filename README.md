@@ -4,7 +4,7 @@
 
 ## Overview
 
-Mad Tower ("we," "our," or "us") is a mobile game developed for iOS by Jamie Thomas. We are committed to protecting your privacy. This policy explains what information is collected when you use Mad Tower, how it is used, and the choices available to you.
+Mad Tower ("we," "our," or "us") is a mobile game developed for iOS by Madokhn. We are committed to protecting your privacy. This policy explains what information is collected when you use Mad Tower, how it is used, and the choices available to you.
 
 By downloading or playing Mad Tower, you agree to the practices described in this policy.
 
